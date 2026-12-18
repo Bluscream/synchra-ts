@@ -58,10 +58,10 @@
     "test:live": "vitest run --config vitest.live.config.ts"
   },
   "devDependencies": {
-    "@eslint/js": "^9.37.0",
+    "@eslint/js": "^10.0.0",
     "@types/node": "^22.18.6",
     "@vitest/coverage-v8": "^5.0.3",
-    "eslint": "^9.37.0",
+    "eslint": "^10.0.0",
     "prettier": "^3.6.2",
     "tsup": "^8.5.0",
     "tsx": "^4.20.6",
